@@ -1,0 +1,17 @@
+{
+  "name": "event-management-platform",
+  "version": "1.0.0",
+  "description": "Complete event management platform",
+  "scripts": {
+    "dev": "docker-compose up -d",
+    "install": "npm run install:frontend && npm run install:backend",
+    "install:frontend": "cd frontend && npm install",
+    "install:backend": "cd backend && npm install",
+    "build": "npm run build:frontend",
+    "build:frontend": "cd frontend && npm run build",
+    "test": "echo 'Run tests'",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down"
+  },
+  "license": "MIT"
+}
